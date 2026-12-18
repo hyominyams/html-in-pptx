@@ -1,0 +1,7 @@
+# Windows installers are stored with CRLF exactly as written (cmd splits LF-only lines after
+# chcp 65001, and GitHub Pages serves the stored bytes). Mac installers and scripts keep LF.
+*.cmd      -text
+*.command  text eol=lf
+*.py       text eol=lf
+*.mjs      text eol=lf
+*.png      binary
