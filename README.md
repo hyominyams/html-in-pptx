@@ -5,12 +5,13 @@ PowerPoint 슬라이드 안에 **움직이고 클릭되는 웹 페이지**를 �
 
 - 스타일 갤러리: https://hyominyams.github.io/html-in-pptx/styles/gallery.html
 - 시작 템플릿: https://hyominyams.github.io/html-in-pptx/template/
-- 무료 추가 기능 Live Slide: https://hyominyams.github.io/html-in-pptx/addin/
+- 무료 추가 기능 Live Slide: [`addin/`](addin/) 폴더(`manifest.xml`, 설치 파일). 추가 기능 페이지 주소는 `https://hyominyams.github.io/html-in-pptx/addin/`
 
 ```
 html-in-pptx/
 ├─ SKILL.md      Claude용 작업 지침
 ├─ README.md     (이 문서)
+├─ index.html    GitHub Pages 첫 화면 (링크 모음)
 ├─ addin/        무료 콘텐츠 추가 기능 "Live Slide" (페이지·매니페스트·설치 파일)
 ├─ template/     슬라이드 한 장짜리 시작 템플릿 (디자인 토큰 16개 + PowerPoint 대응 런타임)
 ├─ styles/       디자인 가이드: DESIGN.md, 스타일 9개, gallery.html

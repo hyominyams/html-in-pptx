@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>html-in-pptx: PPTX 안에 살아 있는 HTML 슬라이드</title>
+<style>
+  :root { --bg: #FBF7F2; --ink: #1A1416; --muted: #6B5E63; --line: #E4D8D0; --accent: #BB2649; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.65 'Pretendard', system-ui, -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 72px 28px 64px; }
+  .mark { display: block; width: 36px; height: 36px; border: 7px solid var(--accent); margin-bottom: 28px; }
+  h1 { margin: 0 0 14px; font-size: clamp(34px, 6vw, 56px); line-height: 1.12; letter-spacing: -0.04em; font-weight: 900; }
+  p { margin: 0 0 12px; color: var(--muted); }
+  ul { list-style: none; margin: 36px 0 0; padding: 0; border-top: 2px solid var(--ink); }
+  li { border-bottom: 1px solid var(--line); }
+  li a { display: flex; justify-content: space-between; gap: 16px; padding: 18px 2px; color: var(--ink); text-decoration: none; font-weight: 700; }
+  li a span { color: var(--muted); font-weight: 400; text-align: right; }
+  li a:hover { color: var(--accent); }
+  code { padding: 1px 6px; background: #F3E9E1; border-radius: 4px; font-size: .92em; }
+</style>
+</head>
+<body>
+<main>
+  <i class="mark"></i>
+  <h1>PPTX 안에 살아 있는<br>HTML 슬라이드</h1>
+  <p>PowerPoint 슬라이드 안에 움직이고 클릭되는 웹 페이지를 무료 도구로 넣는 Claude 스킬입니다.</p>
+  <p>Claude Code에서는 <code>~/.claude/skills/html-in-pptx</code>에 이 저장소를 받으면 됩니다. 자세한 설치는 GitHub의 README를 보세요.</p>
+  <ul>
+    <li><a href="styles/gallery.html">스타일 갤러리 <span>디자인 9가지 미리 보기</span></a></li>
+    <li><a href="template/">시작 템플릿 <span>슬라이드 한 장, 1920×1080</span></a></li>
+    <li><a href="https://github.com/hyominyams/html-in-pptx/tree/main/addin">Live Slide 추가 기능 <span>manifest.xml · Windows·Mac 설치 파일</span></a></li>
+    <li><a href="https://github.com/hyominyams/html-in-pptx">GitHub 저장소 <span>README · 스킬 설치</span></a></li>
+    <li><a href="https://github.com/hyominyams/html-in-pptx/releases">스킬 zip <span>Claude 앱에 올리기</span></a></li>
+  </ul>
+</main>
+</body>
+</html>
